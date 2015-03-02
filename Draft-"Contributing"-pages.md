@@ -15,9 +15,14 @@ When consensus is not achievable, we defer to the individual owners of each modu
 
 ##Maintainers 
 
-Each repository has a lead maintainer responsible for daily operations, seeking consensus, and for making the final decisions when consensus cannot be achieved. For modules, they have the npm publishing rights and the final say on releasing new versions.
+Each repository has a lead maintainer who is responsible for 
+* Daily operations (approving pull requests, responding to new issues, guiding discussions, and so on).
+* Seeking consensus on engineering decisions.
+* Making the final decisions when consensus cannot be achieved. 
+
+For modules, lead maintainers have npm publishing rights and the final say on releasing new versions.
  
-Lead maintainers cannot be removed unless they leave, assign their position to someone else, or have become inactive for 30 days and fails to respond to attempts to communicate, at which point a new contributor will assume responsibility for the repository. 
+Lead maintainers can be removed only if they leave, assign their position to someone else, or have become inactive for 30 days and fail to respond to attempts to communicate, at which point a new contributor will assume responsibility for the repository. 
 
 There are two groups of lead maintainers, based on the designation of each repository (core and community):
 
