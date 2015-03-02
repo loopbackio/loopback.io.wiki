@@ -17,7 +17,7 @@ When consensus is not achievable, we defer to the individual owners of each modu
 
 ##Maintainers 
 
-Each repository is assigned a lead maintainer. Lead maintainers are responsible for the daily operations of the repository, for seeking consensus, and for making the final decisions when consensus cannot be achieved. For modules, they have the npm publishing rights and the final say on releasing new versions.
+Each repository has a lead maintainer responsible for daily operations, seeking consensus, and for making the final decisions when consensus cannot be achieved. For modules, they have the npm publishing rights and the final say on releasing new versions.
 
 Lead maintainers cannot be removed unless they leave, assign their position to someone else, or have become inactive for 30 days and fails to respond to attempts to communicate, at which point a new contributor will assume responsibility for the repository. There are no other ways to remove a lead maintainer as long as the repository remains part of the LoopBack organization.
 
