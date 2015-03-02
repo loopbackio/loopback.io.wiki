@@ -2,6 +2,8 @@ _This is a draft for new content to go into "Contributing" page_
 
 _NOTE: We have a short list of repos in http://loopback.io/contributing/ and a link to the longer list in the docs.  Should we list ALL the repos on the page?_
 
+***
+
 The lead maintainers of the LoopBack repositories run the LoopBack project.  The maintainers make decisions with the wider community by consensus whenever possible. If consensus is not possible, the lead maintainer of the relevant repository has the final say. Lead maintainers cannot be removed unless they leave or hand over the repository to someone else. However, others can fork repositories. 
 
 ## Governance
