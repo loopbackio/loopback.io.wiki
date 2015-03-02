@@ -36,6 +36,6 @@ The current LoopBack lead maintainers include StrongLoop employees and other act
  - [Raymond Feng](https://github.com/raymondfeng)
  - [Ritchie Matori](https://github.com/ritch)
  - [Miroslav Bajtos](https://github.com/bajtos)
- - Samuel?
+ - [Samuel Reed](https://github.com/STRML)
  - [Fabien Franzen](https://github.com/fabien)
  - [Clark Wang](https://github.com/clarkorz)
