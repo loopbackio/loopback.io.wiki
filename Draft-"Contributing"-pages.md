@@ -29,3 +29,13 @@ There are two groups of lead maintainers, based on the designation of each repos
 **Core contributors** - are those who maintain LoopBack or one of its dependencies. Core contributors work together to guide the core framework, make decisions about releases and breaking changes, and are responsible for the daily maintenance of the core repositories. They also decide to accept or create new repositories, as well as remove repositories from the organization. The core contributors operate on consensus only on all matters not specific to an individual repository. When no consensus is possible, the status-quo remains. Each core contributor has the final say over the repositories they lead, including the modules the repository depends on. Core contributors have full read/write/admin access to all the core repositories.
 
 **Community contributors** - are all the lead maintainers of repositories within the organization. Each community contributor has the final say over the repositories they lead, including the modules the repository depends on. Community contributors have full read/write/admin access to all the community repositories.
+
+### LoopBack lead maintainers
+
+The current LoopBack lead maintainers include StrongLoop employees and other active community members:
+ - [Raymond Feng](https://github.com/raymondfeng)
+ - [Ritchie Matori](https://github.com/ritch)
+ - [Miroslav Bajtos](https://github.com/bajtos)
+ - Samuel?
+ - [Fabien Franzen](https://github.com/fabien)
+ - [Clark Wang]https://github.com/clarkorz()
