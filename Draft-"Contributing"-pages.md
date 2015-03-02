@@ -1,6 +1,6 @@
 _This is a draft for new content to go into "Contributing" page_
 
-The LoopBack project is run by the lead maintainers of its repositories. Decisions are made by consensus whenever possible. If consensus is not possible, the lead maintainer of the relevant repository has the final say. Lead maintainers cannot be removed unless they leave or hand over the repository to someone else. However, repositories can be forked and removed from the organization. The entire project is run by consensus by its lead maintainers.
+The lead maintainers of the LoopBack repositories run the LoopBack project.  The maintainers make decisions with the wider community by consensus whenever possible. If consensus is not possible, the lead maintainer of the relevant repository has the final say. Lead maintainers cannot be removed unless they leave or hand over the repository to someone else. However, others can fork repositories. 
 
 ## Governance
 
@@ -8,7 +8,7 @@ This document defined the rules and processes through which the LoopBack communi
 
 ###Principles
 
-LoopBack is an open, inclusive, and tolerant community of people working together to build a best-in-class set of node.js modules.  We value diversity of individuals and opinions, and seek to operate on consensus whenever possible.  We strive to maintain a welcoming, including, and harassment-free environment throughout the organization, regardless of the form of communication.
+LoopBack is an open, inclusive, and tolerant community of people working together to build a world-class Node framework and tools.  We value diversity of individuals and opinions, and seek to operate on consensus whenever possible.  We strive to maintain a welcoming, including, and harassment-free environment throughout the organization, regardless of the form of communication.
 When consensus is not achievable, we defer to the individual owners of each module to reach a conclusion; the powers of the individual owner are kept in check by the ability of the community to fork and replace its dependencies on the individual module and maintainer.
 
 ##Maintainers 
@@ -17,7 +17,7 @@ Each repository is assigned a lead maintainer. Lead maintainers are responsible 
 
 Lead maintainers cannot be removed unless they leave, assign their position to someone else, or have become inactive for 30 days and fails to respond to attempts to communicate, at which point a new contributor will assume responsibility for the repository. There are no other ways to remove a lead maintainer as long as the repository remains part of the LoopBack organization.
 
-LoopBack is managed by its lead maintainers in two groups based on the designation of each repository (core and community):
+There are two groups of lead maintainers, based on the designation of each repository (core and community):
 
 **Core contributors** - are those who maintain LoopBack or one of its dependencies. Core contributors work together to guide the core framework, make decisions about releases and breaking changes, and are responsible for the daily maintenance of the core repositories. They also decide to accept or create new repositories, as well as remove repositories from the organization. The core contributors operate on consensus only on all matters not specific to an individual repository. When no consensus is possible, the status-quo remains. Each core contributor has the final say over the repositories they lead, including the modules the repository depends on. Core contributors have full read/write/admin access to all the core repositories.
 
