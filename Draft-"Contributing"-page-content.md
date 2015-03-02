@@ -6,11 +6,11 @@ _NOTE: We have a short list of repos in http://loopback.io/contributing/ and a l
 
 ## Governance
 
-This document defined the rules and processes through which the LoopBack community makes decisions and shares control and leadership. The governance model was designed to follow the spirit and tradition of open source by embracing consensus, forking, and individual ownership as its building blocks.
+This document defines the rules and processes through which the LoopBack community makes decisions and shares control and leadership. The governance model was designed to follow the spirit and tradition of open source by embracing consensus, forking, and individual ownership as its building blocks.
 
 ###Principles
 
-LoopBack is an open, inclusive, and tolerant community of people working together to build a world-class Node framework and tools.  We value diversity of individuals and opinions, and seek to operate on consensus whenever possible.  We strive to maintain a welcoming, including, and harassment-free environment throughout the organization, regardless of the form of communication.
+LoopBack is an open, inclusive, and tolerant community of people working together to build a world-class Node framework and tools.  We value diversity of individuals and opinions, and seek to operate on consensus whenever possible.  We strive to maintain a welcoming, including, and harassment-free environment, regardless of the form of communication.
 When consensus is not achievable, we defer to the individual owners of each module to reach a conclusion; the powers of the individual owner are kept in check by the ability of the community to fork and replace its dependencies on the individual module and maintainer.
 
 ##Maintainers 
@@ -22,7 +22,7 @@ Each repository has a lead maintainer who is responsible for:
 
 For modules, lead maintainers have npm publishing rights and the final say on releasing new versions.
  
-Lead maintainers can be removed only if they leave, assign their position to someone else, or have become inactive for 30 days and fail to respond to attempts to communicate, at which point a new contributor will assume responsibility for the repository. 
+Lead maintainers can be removed only if they leave, assign their position to someone else, or are  inactive for 30 days and fail to respond to attempts to communicate, at which point a new contributor will assume responsibility for the repository. 
 
 Core contributors help maintain LoopBack or one of its dependencies. Core contributors work together to guide the core framework, make decisions about releases and breaking changes, and are responsible for the daily maintenance of the core repositories. They also decide to accept or create new repositories, as well as remove repositories from the organization. The core contributors operate on consensus only on all matters not specific to an individual repository. When no consensus is possible, the status-quo remains. Each core contributor has the final say over the repositories they lead, including the modules the repository depends on. Core contributors have full read/write/admin access to all the core repositories.
 
