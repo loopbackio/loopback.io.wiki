@@ -13,15 +13,12 @@ When consensus is not achievable, we defer to the individual owners of each modu
 
 ##Maintainers 
 
-Each repository is assigned a lead maintainer. Lead maintainers act as the repository's BDFL (benevolent dictator for life) and are responsible for the daily operations of the repository, for seeking consensus, and for making the final decisions when consensus cannot be achieved. For modules, they have the npm publishing rights and the final say on releasing new versions.
+Each repository is assigned a lead maintainer. Lead maintainers are responsible for the daily operations of the repository, for seeking consensus, and for making the final decisions when consensus cannot be achieved. For modules, they have the npm publishing rights and the final say on releasing new versions.
 
 Lead maintainers cannot be removed unless they leave, assign their position to someone else, or have become inactive for 30 days and fails to respond to attempts to communicate, at which point a new contributor will assume responsibility for the repository. There are no other ways to remove a lead maintainer as long as the repository remains part of the LoopBack organization.
 
 LoopBack is managed by its lead maintainers in two groups based on the designation of each repository (core and community):
 
-**Core contributors** - are those who maintain hapi or one of its dependencies. Core contributors work together to guide the core framework, make decisions about releases and breaking changes, and are responsible for the daily maintenance of the core repositories. They also decide to accept or create new repositories, as well as remove repositories from the organization. The core contributors operate on consensus only on all matters not specific to an individual repository. When no consensus is possible, the status-quo remains. Each core contributor has the final say over the repositories they lead, including the modules the repository depends on. Core contributors have full read/write/admin access to all the core repositories.
+**Core contributors** - are those who maintain LoopBack or one of its dependencies. Core contributors work together to guide the core framework, make decisions about releases and breaking changes, and are responsible for the daily maintenance of the core repositories. They also decide to accept or create new repositories, as well as remove repositories from the organization. The core contributors operate on consensus only on all matters not specific to an individual repository. When no consensus is possible, the status-quo remains. Each core contributor has the final say over the repositories they lead, including the modules the repository depends on. Core contributors have full read/write/admin access to all the core repositories.
 
 **Community contributors** - are all the lead maintainers of repositories within the organization. Each community contributor has the final say over the repositories they lead, including the modules the repository depends on. Community contributors have full read/write/admin access to all the community repositories.
-hapi Lead maintainer
-
-By the virtue of the lead maintainer's powers, the lead maintainer of the hapi repository can affect the designation (core and community) of each repository (and its lead maintainer) by making changes to the module's dependencies. They have no other powers, cannot remove or add modules to the organization without core contributors consensus, or make any other decisions outside the scope of the hapi repository.
