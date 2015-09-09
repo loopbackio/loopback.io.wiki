@@ -1,6 +1,6 @@
 Per [issue 25](https://github.com/strongloop/loopback.io/issues/25), add Meteor to the comparison table.
 
-<table border="1" class="comp">
+<table border="1" class="comp" width="100%">
 <tr>
   <th id="feature">&nbsp;</th>
   <th>LoopBack</th>
