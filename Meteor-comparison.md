@@ -8,6 +8,7 @@ Per [issue 25](https://github.com/strongloop/loopback.io/issues/25), add Meteor 
   <th>Hapi</th>
   <th>Sails</th>
   <th>Restify</th>
+  <th>Meteor</th>
 </tr>
 
 <tr>
@@ -17,6 +18,7 @@ Per [issue 25](https://github.com/strongloop/loopback.io/issues/25), add Meteor 
   <td>HTTP server framework</td>
   <td>Web MVC framework</td>
   <td>REST HTTP library</td>
+  <td></td>
 </tr>
 
 <tr>
@@ -26,6 +28,7 @@ Per [issue 25](https://github.com/strongloop/loopback.io/issues/25), add Meteor 
   <td>Modularity, security</td>
   <td>Rails familiarity, MVC</td>
   <td>Simplicity, REST routing</td>
+  <td></td>
 </tr>
 
 <tr>
@@ -35,6 +38,7 @@ Per [issue 25](https://github.com/strongloop/loopback.io/issues/25), add Meteor 
   <td>Complex web apps, APIs</td>
   <td>Web apps, APIs</td>
   <td>Simple REST APIs</td>
+  <td></td>
 </tr>
 
 <tr>
@@ -44,6 +48,7 @@ Per [issue 25](https://github.com/strongloop/loopback.io/issues/25), add Meteor 
   <td>4k</td>
   <td>10k</td>
   <td>3k</td>
+  <td></td>
 </tr>
 
 <tr>
@@ -53,6 +58,7 @@ Per [issue 25](https://github.com/strongloop/loopback.io/issues/25), add Meteor 
   <td>N/A</td>
   <td>N/A</td>
   <td>Joyent</td>
+  <td></td>
 </tr>
 
 <tr>
@@ -62,6 +68,7 @@ Per [issue 25](https://github.com/strongloop/loopback.io/issues/25), add Meteor 
   <td>None</td>
   <td>None</td>
   <td>None</td>
+  <td></td>
 </tr>
 
 <tr>
@@ -71,6 +78,7 @@ Per [issue 25](https://github.com/strongloop/loopback.io/issues/25), add Meteor 
   <td>None</td>
   <td>None</td>
   <td>None</td>
+  <td></td>
 </tr>
 
 <tr>
@@ -80,6 +88,7 @@ Per [issue 25](https://github.com/strongloop/loopback.io/issues/25), add Meteor 
   <td>Yeoman generator</td>
   <td>Yeoman generator</td>
   <td>Yeoman generator</td>
+  <td></td>
 </tr>
 
 <tr>
@@ -89,6 +98,7 @@ Per [issue 25](https://github.com/strongloop/loopback.io/issues/25), add Meteor 
   <td>No</td>
   <td>No</td>
   <td>No</td>
+  <td></td>
 </tr>
 
 <tr>
@@ -98,6 +108,7 @@ Per [issue 25](https://github.com/strongloop/loopback.io/issues/25), add Meteor 
   <td>Yes</td>
   <td>Yes</td>
   <td>Yes</td>
+  <td></td>
 </tr>
 
 <tr>
@@ -105,6 +116,7 @@ Per [issue 25](https://github.com/strongloop/loopback.io/issues/25), add Meteor 
   <td>Push, File Storage, Passport, OAuth 2.0, Express Middleware</td>
   <td>Express / Connect Middleware</td>
   <td>Hapi Plugins</td>
+  <td></td>
   <td></td>
   <td></td>
 </tr>
@@ -116,6 +128,7 @@ Per [issue 25](https://github.com/strongloop/loopback.io/issues/25), add Meteor 
   <td>None</td>
   <td>In-memory, File, PostgreSQL, MySQL, MongoDB </td>
   <td>None</td>
+  <td></td>
 </tr>
 
 <tr>
@@ -125,5 +138,6 @@ Per [issue 25](https://github.com/strongloop/loopback.io/issues/25), add Meteor 
   <td>No</td>
   <td>No</td>
   <td>No</td>
+  <td></td>
 </tr>
 </table>
