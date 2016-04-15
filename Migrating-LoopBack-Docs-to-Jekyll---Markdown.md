@@ -2,8 +2,8 @@ To create an open-source site similar to [Express docs](https://github.com/stron
 
 1. Export content of APIC space to HTML.  (This space now contains the source documentation for LoopBack, which is duplicated in pages with the same title in the LB space.)
 2. Convert/strip HTML to markdown using script.
-3. Split export file into multiple files (one per article).
 4. Get image content from Confluence.
+4. Edit md files to make images show up properly.
 5. Commit .md and image files to repo.
 
 NOTE: It might be better to export to Word and then convert the Word files to markdown.  See [How can doc/docx files be converted to markdown or structured text?](http://stackoverflow.com/questions/16383237/how-can-doc-docx-files-be-converted-to-markdown-or-structured-text).
