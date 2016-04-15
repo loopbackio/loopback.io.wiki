@@ -1,6 +1,6 @@
 To create an open-source site similar to [Express docs](https://github.com/strongloop/expressjs.com):
 
-1. Export content of APIC space to HTML.
+1. Export content of APIC space to HTML.  (This space now contains the source documentation for LoopBack, which is duplicated in pages with the same title in the LB space.)
 2. Convert/strip HTML to markdown using script.
 3. Split export file into multiple files (one per article).
 4. Get image content from Confluence.
