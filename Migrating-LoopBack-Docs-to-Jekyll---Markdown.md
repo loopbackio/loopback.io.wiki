@@ -16,3 +16,6 @@ Now, all the articles are in the repo in markdown.  Next we need to create the o
 
 1. Create directories for the navigation hierarchy.  We could leave them all in one dir, but easier to manage and work with if organized into multiple dirs.
 1. Figure out best way to implement navigation.  Should it be a side-nav as it is currently, or some kind of top-of-the-page menu system as on http://expressjs.com?
+
+References:
+- https://gist.github.com/kasperisager/9416313
