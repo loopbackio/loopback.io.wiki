@@ -6,6 +6,8 @@ To create an open-source site similar to [Express docs](https://github.com/stron
 4. Get image content from Confluence.
 5. Commit .md and image files to repo.
 
+NOTE: It might be better to export to Word and then convert the Word files to markdown.  See [How can doc/docx files be converted to markdown or structured text?](http://stackoverflow.com/questions/16383237/how-can-doc-docx-files-be-converted-to-markdown-or-structured-text).
+
 Now, all the articles are in the repo in markdown.  Next we need to create the organization/navigation:
 
 1. Create directories for the navigation hierarchy.  We could leave them all in one dir, but easier to manage and work with if organized into multiple dirs.
