@@ -8,7 +8,11 @@ To create an open-source site similar to [Express docs](https://github.com/stron
 
 NOTE: It might be better to export to Word and then convert the Word files to markdown.  See [How can doc/docx files be converted to markdown or structured text?](http://stackoverflow.com/questions/16383237/how-can-doc-docx-files-be-converted-to-markdown-or-structured-text).
 
+Other references:
+- https://domchristie.github.io/to-markdown/ Online HTML to MD converter.
+- http://pandoc.org/
+
 Now, all the articles are in the repo in markdown.  Next we need to create the organization/navigation:
 
 1. Create directories for the navigation hierarchy.  We could leave them all in one dir, but easier to manage and work with if organized into multiple dirs.
-1. Figure out best way to implement navigation.  Should it be a side-nav as it is currently, or some kind of top-of-the-page menu system as on http://expressjs.com.
+1. Figure out best way to implement navigation.  Should it be a side-nav as it is currently, or some kind of top-of-the-page menu system as on http://expressjs.com?
