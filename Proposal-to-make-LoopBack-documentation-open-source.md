@@ -15,5 +15,6 @@ As part of this migration, it may make sense to remove StrongLoop branding from 
 
 1. Create navigation framework similar to existing LH nav.  Ideally, nav content would be sourced as nested lists in markdown and provide a nice "expandable" navigation widget.
 1. Migrate content from Confluence to markdown.  See [[Migrating LoopBack Docs to Markdown for use with Jekyll]] for details.
+1. Create macro to link from (old) Confluence pages to corresponding/new loopback.io/doc pages.
 1. Publicize/socialize new site to encourage community participation.
 
