@@ -16,6 +16,7 @@ As part of this migration, it may make sense to review branding of the docs: do 
 1. Create navigation framework similar to existing LH nav.  Ideally, nav content would be sourced as nested lists in markdown and provide a nice "expandable" navigation widget.
 1. Migrate content from Confluence to markdown.  See [[Migrating LoopBack Docs to Markdown for use with Jekyll]] for details.
 1. Figure out how to deal with content that we currently "transclude" (dynamically include) from other GitHub repos.  Typically, these are example repo README files.  We use a special Confluence macro to "single source" this content; we can do something similar with a Jekyll plugin, but there are wrinkles.
+1. Use Google Custom Search to provide basic search functionality (see https://docs.strongloop.com/display/APIC/Search+LoopBack+docs).
 1. Review branding of new site (StrongLoop vs. LoopBack).
 1. Create Confluence macro to link from (old) Confluence pages to corresponding/new loopback.io pages.
 1. Publicize/socialize new site to encourage community participation.
