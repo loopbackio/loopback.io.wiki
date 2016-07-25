@@ -29,13 +29,6 @@ This is the HTML export of [Authentication, authorization, and permissions](http
 
                 <div id="content" class="view">
                     <div class="page-metadata">
-                        
-        
-    
-        
-    
-        
-    
             Created by <span class='author'> Rand McKinney</span>, last modified on Jun 27, 2016
                         </div>
                     <div id="main-content" class="wiki-content group">
@@ -46,7 +39,6 @@ This is the HTML export of [Authentication, authorization, and permissions](http
                             <ul><li style="line-height: 1.4285715;">Install <strong><a href="https://developer.ibm.com/apiconnect/" class="external-link" rel="nofollow">API Connect</a></strong> or <strong><a href="https://docs.strongloop.com/display/SL/Installing+StrongLoop">StrongLoop</a></strong>.</li><li style="line-height: 1.4285715;">Read <a href="https://docs.strongloop.com/display/APIC/LoopBack+core+concepts">LoopBack core concepts</a>.</li></ul>
                     </div>
     </div>
-
 <div style="width: 250px; border: 1px solid green; border-radius: 5px; background-color: #E6E6E6; float: right; margin: 10px 0 0 15px; padding: 10px; font-size: 90%;">
 <p style="margin-bottom: 0;">
 <b>See also</b>:  <ul><li><a href="https://docs.strongloop.com/display/APIC/Managing+users" rel="nofollow">Managing users</a></li><li><a href="https://docs.strongloop.com/display/APIC/Third-party+login+using+Passport" rel="nofollow">Third-party login using Passport</a></li><li><a href="https://docs.strongloop.com/display/APIC/Using+built-in+models#Usingbuilt-inmodels-Accesscontrolmodels" rel="nofollow">Access control models</a></li><li><a href="https://docs.strongloop.com/display/LB/Tutorial%3A+access+control" rel="nofollow">Tutorial: access control</a></li><li><a href="Security-considerations_9634209.html" rel="nofollow">Security considerations</a></li></ul>
@@ -143,9 +135,6 @@ Product.disableRemoteMethod(&#39;createChangeStream&#39;, true);	// removes (GET
 };</pre>
 </div></div><h3 id="Authentication,authorization,andpermissions-Hidingproperties">Hiding properties</h3><p>To hide a property of a model exposed over REST, define a hidden property.  See <a href="https://docs.strongloop.com/display/APIC/Model+definition+JSON+file#ModeldefinitionJSONfile-Hiddenproperties">Model definition JSON file (Hidden properties)</a>.</p></p>
                     </div>
-
-                    
-                                                      
                 </div>             </div> 
             <div id="footer" role="contentinfo">
                 <section class="footer-body">
