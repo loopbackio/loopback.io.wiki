@@ -11,17 +11,17 @@ To create an open-source site similar to [Express docs](https://github.com/stron
 Every markdown file must start with some Jekyll front-matter that looks like this:
 ```
 ---
-title: LoopBack core concepts
-layout: stub
+title: The article title goes here
+layout: page
 keywords: LoopBack
-tags: [getting_started]
+tags:
 sidebar: lb2_sidebar
-permalink: /doc/lb2/LoopBack-core-concepts.html
+permalink: /doc/lb3/The-file-name-goes-here.html
 summary:
 ---
 ```
 
-NOTE: The three dashes are required.
+NOTE: The three dashes before and after front-matter are required.
 
 ### Article content
 
