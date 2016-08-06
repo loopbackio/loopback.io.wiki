@@ -3,7 +3,7 @@
 Conversion of Confluence HTML to Jekyll Markdown conversion will basically be a series of "search and replace" functions to be applied to every Confluence HTML file. The output will be a markdown file with the same base name, but with `.md` extension, e.g. `Foo.html' is converted to `Foo.md`.
 
 - [File names](file-names)
-- [Artilce title](#article-title)
+- [Article title](#article-title)
 - [Front matter](#front-matter)
 - [Article content](#article-content)
 - [HTML to discard](#html-to-discard)
@@ -57,7 +57,7 @@ NOTE: The three dashes before and after front-matter are required.
 In general, we don't have a consistent summary for every article, so we'll leave the `summary` property blank.
 Confluence export apparently does not include "labels" data, so we'll also leave the `tags` property blank.  This seems pretty lame on the part of Confluence (Atlassian).
 
-### Article content
+## Article content
 
 The actual article content is in:
 
@@ -73,7 +73,9 @@ Some pages may have these, which should just be discarded.
 
 ### Injected CSS
 
-Discard injected CSS: `<style type='text/css'>/*<![CDATA[*/ .... /*]]>*/</style>`
+Discard all of this:
+- Any `<span>...</span>` tags -- stip them out, but keep what's inside the tags.
+- Injected CSS: `<style type='text/css'>/*<![CDATA[*/ .... /*]]>*/</style>`
 
 ### Confluence-generated TOC
 
@@ -133,9 +135,23 @@ NOTE: Most of the image content won't have an `alt` attribute, but let's add the
 
 ## Other conversions
 
+Other standard HTML -> Markdown conversion applies; for example, `<p> ... </p>` just becomes a block of text preceded by a blank line.
+
 ### Code blocks
 
-TBD
+JavaScript code blocks like this:
+```
+<pre class="theme: Emacs; brush: jscript; gutter: false" style="font-size:12px;">
+... Code here ...
+</pre>
+```
+
+Converts to:
+<pre>
+```js
+... Code here ...
+```
+</pre>
 
 ### Notes, Warnings, Tips, etc.
 
