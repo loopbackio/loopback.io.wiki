@@ -2,11 +2,28 @@
 
 Conversion of Confluence HTML to Jekyll Markdown conversion will basically be a series of "search and replace" functions to be applied to every Confluence HTML file. The output will be a markdown file with the same base name, but with `.md` extension, e.g. `Foo.html' is converted to `Foo.md`.
 
-- Title
-- Front matter
-- Article content
-- HTML to discard
+- [File names](file-names)
+- [Artilce title](#article-title)
+- [Front matter](#front-matter)
+- [Article content](#article-content)
+- [HTML to discard](#html-to-discard)
 
+## File names
+
+In the Confluence export, file names are of the form <code><i>Text-name</i>_<i>number</i>.html</code>, where the number is the Confluence revision number.  Since we don't care about the revision number, *stripg the underscore and the number** from the file name.
+
+So, for example:
+
+```
+Connecting-to-MySQL_9634182.html
+```
+
+Would be converted to 
+```
+Connecting-to-MySQL.md
+```
+
+NOTE: Some articles whose titles include special characters (usually a colon) have ONLY a number as the file name, e.g.  `9634118.html`.  We can either handle these manually, or extract a text file name from the article title (see below).
 
 ## Article title
 
