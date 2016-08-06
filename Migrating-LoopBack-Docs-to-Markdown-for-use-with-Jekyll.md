@@ -169,7 +169,7 @@ Converts to:
 
 Converts to:
 ```
-{% include note.html content="... Text content ..." %}
+{% include important.html content="... Text content ..." %}
 ```
 
 ### Macros
