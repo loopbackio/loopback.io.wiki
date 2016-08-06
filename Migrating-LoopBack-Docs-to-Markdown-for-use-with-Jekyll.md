@@ -8,6 +8,10 @@ To create an open-source site similar to [Express docs](https://github.com/stron
 
 ## Conversion from HTML to markdown
 
+### Title
+
+Article title is in `<span id="title-text">...</span>`.  Use the contents of this tag as the value for the `title` property in the article front-matter.
+
 ### Front matter
 
 Every markdown file must start with some Jekyll front-matter that looks like this:
@@ -24,6 +28,9 @@ summary:
 ```
 
 NOTE: The three dashes before and after front-matter are required.
+
+In general, we don't have a consistent summary for every article, so we'll leave the `summary` property blank.
+Confluence export apparently does not include "labels" data, so we'll also leave the `tags` property blank.  This seems pretty lame on the part of Confluence (Atlassian).
 
 ### Article content
 
