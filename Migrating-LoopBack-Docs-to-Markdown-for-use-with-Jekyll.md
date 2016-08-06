@@ -1,8 +1,10 @@
-To create an open-source site similar to [Express docs](https://github.com/strongloop/expressjs.com):
+**GOAL**: To create an open-source site similar to [Express docs](https://github.com/strongloop/expressjs.com).  High-level tasks:
 
 1. Export content of APIC space to HTML.  (This space now contains the source documentation for LoopBack, which is duplicated in pages with the same title in the LB space.)
 2. Convert/strip HTML to markdown using script.
-4. Get image content from Confluence.
+3. Add pages to this repo, edit as necessary
+
+When site goes live, replace Confluence pages with redirects to here.
 
 **NOTE**: Although the long-term plan is to have both LoopBack 2.x and 3.0 docs, initially we should focus on 2.x, since 3.0 is not released yet.  As the 3.0 release approaches, we can "clone" the 2.0 docs into `/docs/lb3`, and then add/modify the content as needed.
 
@@ -11,6 +13,8 @@ To create an open-source site similar to [Express docs](https://github.com/stron
 ### Title
 
 Article title is in `<span id="title-text">...</span>`.  Use the contents of this tag as the value for the `title` property in the article front-matter.
+
+**NOTE**: If the title includes a colon character (:), Jekyll requires the `title` property to be quoted.  In the Confluence export, these articles will have file names that are numbers instead of text.
 
 ### Front matter
 
@@ -62,6 +66,16 @@ Since our Jekyll theme has it's own [automatic generated TOCs](http://idratherbe
 The class selector `rbtoc1470354523244` varies by page.
 
 ### Links
+
+We need to process links whose `href` destination URL begins with `https://docs.strongloop.com/display/APIC/` so they link to the new page here instead of the old page.  All other links should be left "as is".
+
+Convert
+```
+https://docs.strongloop.com/display/APIC/Creating+model+relations
+```
+To 
+
+
 
 ### Images
 
