@@ -147,15 +147,15 @@ Converts to:
 **Warning**
 
 ```
-    <div class="aui-message warning shadowed information-macro">
-      <span class="aui-icon icon-warning">Icon</span>
+    <div class="aui-message problem shadowed information-macro">
+      <span class="aui-icon icon-problem">Icon</span>
         <div class="message-content"> ... Text content ... </div>
     </div>
 ```
 
 Converts to:
 ```
-{% include note.html content="... Text content ..." %}
+{% include warning.html content="... Text content ..." %}
 ```
 
 **Note**
@@ -169,27 +169,16 @@ Converts to:
 
 Converts to:
 ```
-{% include warning.html content="... Text content ..." %}
+{% include note.html content="... Text content ..." %}
 ```
----
-
-
-`<span class="aui-icon icon-problem">Icon</span>`
-
-`<span class="aui-icon icon-hint">Icon</span>`
-
-
-
-Converts to
 
 ### Macros
 
-
-
+TBD
 
 ---
 ### Note
-I'm assuming we can convert the HTML to markdown without too much trouble, but I'm keeping this here for reference in case we need it.
+_I'm assuming we can convert the HTML to markdown without too much trouble, but I'm keeping this here for reference in case we need it._
 
 In case it's easier to export to Word and then convert the Word files to markdown.  See [How can doc/docx files be converted to markdown or structured text?](http://stackoverflow.com/questions/16383237/how-can-doc-docx-files-be-converted-to-markdown-or-structured-text).
 
