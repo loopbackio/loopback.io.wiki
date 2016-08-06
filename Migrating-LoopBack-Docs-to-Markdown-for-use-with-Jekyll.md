@@ -12,7 +12,13 @@ When site goes live, replace Confluence pages with redirects to here.
 
 ### Title
 
-Article title is in `<span id="title-text">...</span>`.  Use the contents of this tag as the value for the `title` property in the article front-matter.
+Article title is in this block:
+```
+<h1 id="title-heading" class="pagetitle">
+  <span id="title-text">... Article title ... </span>
+</h1>
+```
+Use the contents of the `<span id="title-text">` tag as the value for the `title` property in the article front-matter.
 
 **NOTE**: If the title includes a colon character (:), Jekyll requires the `title` property to be quoted.  In the Confluence export, these articles will have file names that are numbers instead of text.
 
@@ -38,11 +44,11 @@ Confluence export apparently does not include "labels" data, so we'll also leave
 
 ### Article content
 
-The actual article content is in 
-```
-<div id="main-content" class="wiki-content group">
-...
-</div>
+The actual article content is in:
+
+```<div id="main-content" class="wiki-content group">
+... Content here ...
+</div>```
 
 Everthing above and below this, i.e. outside of this tag, can be discarded.
 
@@ -71,11 +77,25 @@ We need to process links whose `href` destination URL begins with `https://docs.
 
 Convert
 ```
-https://docs.strongloop.com/display/APIC/Creating+model+relations
+<a href="https://docs.strongloop.com/display/APIC/Creating+model+relations" rel="nofollow">
+ Creating model relations
+</a>
 ```
 To 
 
+```[Creating model relations](/doc/lb2/Creating-model-relations.html)```
 
+### Headings
+
+Convert headings as follows:
+
+| Confluence HTML  | Markdown |
+| ------------- | ------------- |
+| `<h2> .. </h2>`  | `##`    |
+| `<h3> .. </h3>`  | `###`    |
+| `<h4> .. </h4>`  | `###`    |
+| `<h5> .. </h5>`  | `###`    |
+| `<h6> .. </h6>`  | `###`    |
 
 ### Images
 
