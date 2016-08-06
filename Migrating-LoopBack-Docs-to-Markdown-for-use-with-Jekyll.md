@@ -107,8 +107,28 @@ Convert headings as follows:
 
 ### Images
 
+We'll copy all the image files (`.png` files, etc.) into the `/images` folder.  It's not clear that it would be helpful to separate the LB2 images from LB3, etc.  It might be easier just to keep all the image files in the same place.
+
+Convert image tags to the Jekyll template [image include](http://idratherbewriting.com/documentation-theme-jekyll/mydoc_images.html).
+
+So, for example, this HTML:
+```
+<img class="confluence-embedded-image" height="388" width="700" src="attachments/9634213/9830499.png" data-image-src="attachments/9634213/9830499.png">
+```
+
+Converts to:
+
+```
+{% include image.html file="9830499.png" alt="" %"}
+```
+
+NOTE: Most of the image content won't have an `alt` attribute, but let's add the attribute to the Jekyll include, to make it easier to add it later.  
+
 ### Other conversions
 
+#### Code blocks
+
+TBD
 
 #### Notes, Warnings, Tips, etc.
 
