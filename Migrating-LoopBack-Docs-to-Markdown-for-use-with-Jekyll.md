@@ -10,7 +10,7 @@ When site goes live, replace Confluence pages with redirects to here.
 
 **NOTE**: Although the long-term plan is to have both LoopBack 2.x and 3.0 docs, initially we should focus on 2.x, since 3.0 is not released yet.  As the 3.0 release approaches, we can "clone" the 2.0 docs into `/docs/lb3`, and then add/modify the content as needed.
 
-For details of how to convert Confluence HTML to markdown, see [[Conversion rules]].
+**For details of how to convert Confluence HTML to markdown, see [[Conversion rules]].**
 
 ---
 ### Note
