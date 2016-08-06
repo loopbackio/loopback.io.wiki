@@ -34,6 +34,33 @@ Confluence export apparently does not include "labels" data, so we'll also leave
 
 ### Article content
 
+The actual article content is in 
+```
+<div id="main-content" class="wiki-content group">
+...
+</div>
+
+Everthing above and below this, i.e. outside of this tag, can be discarded.
+
+### Other stuff that should be discarded.
+
+Some pages may have these, which should just be discarded.
+
+#### Injected CSS
+
+Discard injected CSS: `<style type='text/css'>/*<![CDATA[*/ .... /*]]>*/</style>`
+
+#### Confluence-generated TOC
+
+Since our Jekyll theme has it's own [automatic generated TOCs](http://idratherbewriting.com/documentation-theme-jekyll/mydoc_pages.html#automatic-mini-tocs), we should discard this HTML (that occurs only in some pages):
+```
+<div class='toc-macro rbtoc1470354523244'>
+...
+</div>
+```
+
+The class selector `rbtoc1470354523244` varies by page.
+
 ### Links
 
 ### Images
