@@ -4,6 +4,8 @@ To create an open-source site similar to [Express docs](https://github.com/stron
 2. Convert/strip HTML to markdown using script.
 4. Get image content from Confluence.
 
+**NOTE**: Although the long-term plan is to have both LoopBack 2.x and 3.0 docs, initially we should focus on 2.x, since 3.0 is not released yet.  As the 3.0 release approaches, we can "clone" the 2.0 docs into `/docs/lb3`, and then add/modify the content as needed.
+
 ## Conversion from HTML to markdown
 
 ### Front matter
@@ -16,7 +18,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/lb3/The-file-name-goes-here.html
+permalink: /doc/lb2/The-file-name-goes-here.html
 summary:
 ---
 ```
