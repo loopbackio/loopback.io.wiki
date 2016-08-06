@@ -7,6 +7,10 @@ Conversion of Confluence HTML to Jekyll Markdown conversion will basically be a 
 - [Front matter](#front-matter)
 - [Article content](#article-content)
 - [HTML to discard](#html-to-discard)
+- [Links](#links)
+- [Headings](#headings)
+- [Images](#images)
+- [Other conversions](#other-conversions)
 
 ## File names
 
