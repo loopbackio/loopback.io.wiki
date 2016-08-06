@@ -10,6 +10,14 @@ When site goes live, replace Confluence pages with redirects to here.
 
 ## Conversion from HTML to markdown
 
+Conversion will basically be a series of "search and replace" functions to be applied to every Confluence HTML file. The output will be a markdown file with the same base name, but with `.md` extension, e.g. `Foo.html' is converted to `Foo.md`.
+
+- Title
+- Front matter
+- Article content
+- HTML to discard
+
+
 ### Title
 
 Article title is in this block:
@@ -52,7 +60,7 @@ The actual article content is in:
 
 Everthing above and below this, i.e. outside of this tag, can be discarded.
 
-### Other stuff that should be discarded.
+### HTML to discard
 
 Some pages may have these, which should just be discarded.
 
@@ -98,6 +106,81 @@ Convert headings as follows:
 | `<h6> .. </h6>`  | `###`    |
 
 ### Images
+
+### Other conversions
+
+
+#### Notes, Warnings, Tips, etc.
+
+These Confluence macros convert to Jekyll [alerts](http://idratherbewriting.com/documentation-theme-jekyll/mydoc_alerts.html).  Unfortunately, the names are confusingly different.
+
+We use the Confluence macro names here, but what really matters is the `div class` attribute.
+
+**Information**
+
+```
+    <div class="aui-message hint shadowed information-macro">
+      <span class="aui-icon icon-hint">Icon</span>
+        <div class="message-content"> ... Text content ... </div>
+    </div>
+```
+
+Converts to:
+```
+{% include note.html content="... Text content ..." %}
+```
+
+**Tip**
+
+```
+    <div class="aui-message success shadowed information-macro">
+      <span class="aui-icon icon-success">Icon</span>
+        <div class="message-content"> ... Text content ... </div>
+    </div>
+```
+
+Converts to:
+```
+{% include tip.html content="... Text content ..." %}
+```
+
+**Warning**
+
+```
+    <div class="aui-message warning shadowed information-macro">
+      <span class="aui-icon icon-warning">Icon</span>
+        <div class="message-content"> ... Text content ... </div>
+    </div>
+```
+
+Converts to:
+```
+{% include note.html content="... Text content ..." %}
+```
+
+**Note**
+
+```
+    <div class="aui-message warning shadowed information-macro">
+      <span class="aui-icon icon-warning">Icon</span>
+        <div class="message-content"> ... Text content ... </div>
+    </div>
+```
+
+Converts to:
+```
+{% include warning.html content="... Text content ..." %}
+```
+---
+
+
+`<span class="aui-icon icon-problem">Icon</span>`
+
+`<span class="aui-icon icon-hint">Icon</span>`
+
+
+
+Converts to
 
 ### Macros
 
