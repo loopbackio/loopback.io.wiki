@@ -11,6 +11,7 @@ Conversion of Confluence HTML to Jekyll Markdown conversion will basically be a 
 - [Headings](#headings)
 - [Images](#images)
 - [Other conversions](#other-conversions)
+- [Other macros](#other-macros)
 
 ## File names
 
@@ -224,7 +225,7 @@ Converts to:
 
 ## Other macros
 
-User comment: This macro is used for internal review comments.  The text should be hidden from readers.
+**Review comment**: This macro is used for internal review comments.  The text should be hidden from readers.
 
 In Confluence:
 ```
@@ -239,3 +240,5 @@ Markdown:
 ...
 </div>
 ```
+
+
