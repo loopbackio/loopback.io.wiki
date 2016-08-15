@@ -1,6 +1,6 @@
 ## Overview
 
-Conversion of Confluence HTML to Jekyll Markdown conversion will basically be a series of "search and replace" functions to be applied to every Confluence HTML file. The output will be a markdown file with the same base name, but with `.md` extension, e.g. `Foo.html' is converted to `Foo.md`.
+Conversion of Confluence HTML to Jekyll Markdown conversion will basically be a series of "search and replace" functions to be applied to every Confluence HTML file. The output will be a markdown file.
 
 - [File names](file-names)
 - [Article title](#article-title)
