@@ -70,7 +70,7 @@ The actual article content is in:
 ... Content here ...
 </div>```
 
-Everthing above and below this, i.e. outside of this tag, can be discarded.
+Everything above and below this, i.e. outside of this tag, can be discarded.
 
 ## HTML to discard
 
@@ -79,12 +79,12 @@ Some pages may have these, which should just be discarded.
 ### Injected CSS
 
 Discard all of this:
-- Any `<span>...</span>` tags -- stip them out, but keep what's inside the tags.
+- Any `<span>...</span>` tags -- strip them out, but keep what's inside the tags.
 - Injected CSS: `<style type='text/css'>/*<![CDATA[*/ .... /*]]>*/</style>`
 
 ### Confluence-generated TOC
 
-Since our Jekyll theme has it's own [automatic generated TOCs](http://idratherbewriting.com/documentation-theme-jekyll/mydoc_pages.html#automatic-mini-tocs), we should discard this HTML (that occurs only in some pages):
+Since our Jekyll theme has its own [automatic generated TOCs](http://idratherbewriting.com/documentation-theme-jekyll/mydoc_pages.html#automatic-mini-tocs), we should discard this HTML (that occurs only in some pages):
 ```
 <div class='toc-macro rbtoc1470354523244'>
 ...
@@ -105,7 +105,9 @@ Convert
 ```
 To 
 
-```[Creating model relations](/doc/lb2/Creating-model-relations.html)```
+```[Creating model relations](/doc/{{page.lang}}/lb2/Creating-model-relations.html)```
+
+Note the inclusion of the language page property for localization.
 
 ## Headings
 
@@ -222,4 +224,18 @@ Converts to:
 
 ## Other macros
 
-TBD
+User comment: This macro is used for internal review comments.  The text should be hidden from readers.
+
+In Confluence:
+```
+<div style="border: 1px dashed gray; background-color: #FFFF99; max-width: 800px; padding: 10px; margin: 5px 20px 5px 20px; " class="sl-hidden">
+...
+</div>
+```
+
+Markdown:
+```
+<div class="sl-hidden">
+...
+</div>
+```
