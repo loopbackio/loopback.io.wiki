@@ -52,7 +52,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/lb2/The-file-name-goes-here.html
+permalink: /doc/en/lb2/The-file-name-goes-here.html
 summary:
 ---
 ```
