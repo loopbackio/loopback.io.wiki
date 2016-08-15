@@ -47,6 +47,7 @@ Every markdown file must start with some Jekyll front-matter that looks like thi
 ```
 ---
 title: The article title goes here
+lang: en
 layout: page
 keywords: LoopBack
 tags:
