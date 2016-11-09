@@ -6,6 +6,9 @@ Notes for this project:
 - [[Conversion rules]]: How to convert a Confluence page to a markdown/Jekyll page.
 
 
+Jenkins pipeline for getting various READMEs: 
+https://ci.sl.strongloop.com/job/sl-org/job/loopback.io/job/readme-automation/
+
 
 
 
