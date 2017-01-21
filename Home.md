@@ -1,10 +1,8 @@
-## Moving LoopBack docs to this repo
+## Open doc issues
 
-Notes for this project:
-- [[Proposal to make LoopBack documentation open source]]: High-level project discussion
-- [[Migrating LoopBack Docs to Markdown for use with Jekyll]]: More detail about what's involved.
-- [[Conversion rules]]: How to convert a Confluence page to a markdown/Jekyll page.
+https://github.com/search?o=desc&q=org%3Astrongloop+is%3Aopen+is%3Aissue+label%3Adoc&s=created&type=Issues
 
+## Jenkins pipeline for READMES
 
 Jenkins pipeline for getting various READMEs: 
 https://ci.sl.strongloop.com/job/sl-org/job/loopback.io/job/readme-automation/
