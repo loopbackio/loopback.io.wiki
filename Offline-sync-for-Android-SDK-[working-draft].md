@@ -1,12 +1,10 @@
 From https://github.com/strongloop/loopback-sdk-android/issues/71
 
-@TrevorPage 
+**Goal**: Synchronize objects between an Android client application and Loopback backend.
 
-> Are you suggesting that the Android app could still make use of Loopback's Syncronisation API (such that the Android client "looks like" a client Loopback instance, but actually isn't), or rather are you suggesting it would be better to simply roll your own sync strategy?
+To do this, leverage the server-side Synchronization API that's already available and implement a custom Android client invoking this API. I am not familiar with Android's ContentProvider/SyncAdapter feature, after a quick read of https://developer.android.com/training/sync-adapters/index.html I think they may be the right abstractions to use.
 
-IIRC, my idea was to leverage the server-side Synchronisation API that's already available and implement a custom Android client invoking this API. I am not familiar with Android's ContentProvider/SyncAdapter feature, after a quick read of https://developer.android.com/training/sync-adapters/index.html I think they may be the right abstractions to use.
-
-The synchronisation (we call it "change replication") implemented by LoopBack does not rely on timestamps (like `if-modified-since`), we use the concept of checkpoints instead.  A checkpoint is a number increased whenever a change replication occurs. The client the can query for changes made after the last checkpoint (see the `since` argument of [PersistedModel.changes()](http://apidocs.strongloop.com/loopback/#persistedmodel-changes)).
+The LoopBack replication API does not rely on timestamps (like `if-modified-since`), but rather uses the concept of checkpoints.  A _checkpoint_ is a number increased whenever a change replication occurs. The client the can query for changes made after the last checkpoint (see the `since` argument of [PersistedModel.changes()](http://apidocs.strongloop.com/loopback/#persistedmodel-changes)).
 
 If you are looking for one-way synchronisation only (Android client fetching updates from the server), then I think it may be reasonably easy to implement a SyncAdapter using the current change-replication API.
 
