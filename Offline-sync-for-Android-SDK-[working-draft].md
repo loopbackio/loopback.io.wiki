@@ -1,20 +1,22 @@
 From https://github.com/strongloop/loopback-sdk-android/issues/71
 
+---
+
 **Goal**: Synchronize objects between an Android client application and Loopback backend.
 
 To do this, leverage the server-side Synchronization API that's already available and implement a custom Android client invoking this API. I am not familiar with Android's ContentProvider/SyncAdapter feature, after a quick read of https://developer.android.com/training/sync-adapters/index.html I think they may be the right abstractions to use.
 
 The LoopBack replication API does not rely on timestamps (like `if-modified-since`), but rather uses the concept of checkpoints.  A _checkpoint_ is a number increased whenever a change replication occurs. The client the can query for changes made after the last checkpoint (see the `since` argument of [PersistedModel.changes()](http://apidocs.strongloop.com/loopback/#persistedmodel-changes)).
 
-If you are looking for one-way synchronisation only (Android client fetching updates from the server), then I think it may be reasonably easy to implement a SyncAdapter using the current change-replication API.
+If you are looking for one-way synchronisation only (Android client fetching updates from the server), then  implement a SyncAdapter using the current change-replication API.
 
 > However, I was just curious about whether I could simply enable Sync on the models in my Loopback server to automatically provide me with extra endpoints to provide diffs, revisions, etc.
 
-Yes, the flag is called `trackChanges`. See [Enable change tracking](https://loopback.io/doc/en/lb2/Synchronization.html#enable-change-tracking) in our documentation. I think the other changes described in that section may not be needed if all you want is to fetch changes from the server.
+Yes, the flag is called `trackChanges`. See [Enable change tracking](https://loopback.io/doc/en/lb2/Synchronization.html#enable-change-tracking). The other changes described in that section may not be needed if all you want is to fetch changes from the server.
 
 Our docs contains also a list of methods that are related to change replication ([link](https://loopback.io/doc/en/lb2/Synchronization.html#sync-methods)), see also the source code of the method implementing change replication: [lib/persisted-model.js#L1120-L1308](https://github.com/strongloop/loopback/blob/8a2c01b3d812e0dace140c7c5bc93df561fdcd81/lib/persisted-model.js#L1120-L1308).
 
-I think the simplified algorithm for pulling the changes from the server would be along these lines:
+A simplified algorithm for pulling the changes from the server would be:
 
  1. Create a new server checkpoint by calling `POST /api/mymodels/checkpoint`
  2. Get a list of changes made since the last checkpoint we pulled (CP) by calling `GET /api/mymodels/changes?since=CP`
@@ -50,7 +52,6 @@ I guess if you have many clients that are checking for changes often, then the c
 Yes. Right now, the built-in sync API does not provide any way for filtering the model instances. I.e. your change list will include instances created by other users, and the "bulkUpdate" endpoint will allow the clients to update any instances, including those created by other users.
 
 BTW this is true for the built-in `find` method too - it cannot filter the results based on the currently-logged-in user and if there are ACLs using `$owner` role, then `find` returns 401 unauthorized IIRC.
-
 
 I think there may be a solution though:
  - Disable `bulkUpdate` and any other unused replication endpoints - see https://loopback.io/doc/en/lb3/Exposing-models-over-REST.html
