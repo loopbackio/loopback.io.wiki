@@ -4,7 +4,7 @@ From https://github.com/strongloop/loopback-sdk-android/issues/71
 
 **Goal**: Synchronize objects between an Android client application and Loopback backend.
 
-To do this, leverage the server-side Synchronization API that's already available and implement a custom Android client invoking this API. I am not familiar with Android's ContentProvider/SyncAdapter feature, after a quick read of https://developer.android.com/training/sync-adapters/index.html I think they may be the right abstractions to use.
+To do this, leverage the server-side Synchronization API that's already available and implement a custom Android client invoking this API. [Transferring Data Using Sync Adapters](https://developer.android.com/training/sync-adapters/index.html) indicates that Android's `ContentProvider/SyncAdapter` may be the right abstraction to use.
 
 The LoopBack replication API does not rely on timestamps (like `if-modified-since`), but rather uses the concept of checkpoints.  A _checkpoint_ is a number increased whenever a change replication occurs. The client the can query for changes made after the last checkpoint (see the `since` argument of [PersistedModel.changes()](http://apidocs.strongloop.com/loopback/#persistedmodel-changes)).
 
