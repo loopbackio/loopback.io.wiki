@@ -1,4 +1,4 @@
-There is a new option: `--bluemix` is added to `lb datasource`.
+There is a new  `--bluemix` option for several `lb` commands.
 
 - When used with `lb`, user will get Bluemix config prompts, using which the Bluemix artefacts will be generated.
 - When used with `lb datasource`, it will fetch the provisioned datasource services from Bluemix and present them in the list of choices for datasource to add. Currently only Cloudant and MongoDB services are supported.
