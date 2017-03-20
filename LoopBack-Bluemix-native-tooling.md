@@ -12,7 +12,7 @@ The new `lb bluemix` command has the following options:
 
 A docker image can be created and published on Bluemix using the generated `Dockerfile`
 
-## Test set up
+## Installation
 
 ```
 npm install -g strongloop/loopback-cli#command/bluemix-beta
