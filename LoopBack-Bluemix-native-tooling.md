@@ -23,6 +23,8 @@ npm install -g strongloop/loopback-cli#command/bluemix-beta
 ```
   Bluemix-specific configuration:
 
+lb --bluemix
+
 ? How much memory to allocate for the app? 256M
 ? How many instances of app to run? 2
 ? What is the domain name of the app? mybluemix.net
