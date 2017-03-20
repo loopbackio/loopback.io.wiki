@@ -14,19 +14,22 @@ A docker image can be created and published on Bluemix using the generated `Dock
 
 ## Test set up
 
-If you want to test the features, do the following.
+```
+npm install -g strongloop/loopback-cli#command/bluemix-beta
+```
 
-1. Clone these repos:
-  - https://github.com/strongloop/loopback-cli
-  - https://github.com/strongloop/generator-loopback
-  - https://github.com/strongloop/loopback-workspace
-2. Install the dependencies in `loopback-cli`, `generator-loopback`, and `loopback-workspace`
-3. Delete `generator-loopback` dir from `loopback-cli/node_modules/`
-4. Symlink `generator-loopback` project dir to `loopback-cli/node_modules/`.
-5. Delete `loopback-workspace` dir from `generator-loopback/node_modules/loopback-workspace`
-6. Symlink `loopback-workspace` project dir to `generator-loopback/node_modules/loopback-workspace`.
-7. Checkout the `command/bluemix` branch in `loopback-cli`
-8. Checkout the `command/bluemix` branch in `generator-loopback`
-9. Checkout the `command/bluemix` branch in `loopback-workspace`
-10. Run `npm link` in the `loopback-cli` dir.
-11. Refer to the README of `loopback-cli` for updated commands to test their functionality.
+## App creation
+
+```
+  Bluemix-specific configuration:
+
+? How much memory to allocate for the app? 256M
+? How many instances of app to run? 2
+? What is the domain name of the app? mybluemix.net
+? What is the subdomain of the app? bmtest
+? How much disk space to allocate for the app? 1G
+? Do you want to create toolchain files? Yes
+? Do you want create Dockerfile? Yes
+? Do you want to enable autoscaling? Yes
+? Do you want to enable appmetrics? Yes
+```
