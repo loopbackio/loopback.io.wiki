@@ -18,3 +18,4 @@ In addition to running the loopback.io site locally using Jekyll, you can create
 - Go to **Settings** in your forked repo, e.g. https://github.com/crandmck/loopback.io/settings.-
 - Under **Options > GitHub Pages** for the **Source** setting, choose `gh-pages`.
 
+Now your forked repo will be published at https://<username>.github.io/loopback.io/, e.g. https://crandmck.github.io/loopback.io/
