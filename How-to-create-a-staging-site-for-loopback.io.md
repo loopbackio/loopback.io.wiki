@@ -7,7 +7,6 @@ In addition to running the loopback.io site locally using Jekyll, you can create
     To:
     ```
     url: https://<username>.github.io/loopback.io
-
     ```
     Where `<username>` is your GitHub username, e.g. 
     ```
