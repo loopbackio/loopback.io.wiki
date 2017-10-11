@@ -20,3 +20,8 @@ In addition to [running the loopback.io site locally](README.md) using Jekyll, y
 Now your forked repo/branch will be published at https://&lt;username&gt;.github.io/loopback.io/, e.g. https://crandmck.github.io/loopback.io/
 
 **NOTE**: Some links in the top-bar (and elsewhere) may not work because the staging site is not published at the root of the domain, i.e. on staging it's in the `loopback.io` folder not at the root.
+
+## Updating your fork
+
+Once you've followed the above procedure, after some time has passed, you may need to update your fork with changes made since you forked.  
+You can do this with the [`git` CLI](https://help.github.com/articles/syncing-a-fork/) or in [GitHub](http://www.hpique.com/2013/09/updating-a-fork-directly-from-github/), which is a bit easier.
