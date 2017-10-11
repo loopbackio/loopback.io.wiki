@@ -15,6 +15,6 @@ In addition to [running the loopback.io site locally](README.md) using Jekyll, y
     **IMPORTANT** Do not check in your change to `_config.yml`.
 
 - Go to **Settings** in your forked repo, e.g. https://github.com/crandmck/loopback.io/settings.-
-- Under **Options > GitHub Pages** for the **Source** setting, choose `gh-pages`.
+- Under **Options > GitHub Pages** for the **Source** setting, choose `gh-pages`.  If you've made changes in a different branch, choose that branch instead.
 
-Now your forked repo will be published at https://&lt;username&gt;.github.io/loopback.io/, e.g. https://crandmck.github.io/loopback.io/
+Now your forked repo/branch will be published at https://&lt;username&gt;.github.io/loopback.io/, e.g. https://crandmck.github.io/loopback.io/
