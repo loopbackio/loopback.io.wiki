@@ -18,3 +18,5 @@ In addition to [running the loopback.io site locally](README.md) using Jekyll, y
 - Under **Options > GitHub Pages** for the **Source** setting, choose `gh-pages`.  If you've made changes in a different branch, choose that branch instead.
 
 Now your forked repo/branch will be published at https://&lt;username&gt;.github.io/loopback.io/, e.g. https://crandmck.github.io/loopback.io/
+
+**NOTE**: Some links in the top-bar (and elsewhere) may not work because the staging site is not published at the root of the domain, i.e. on staging it's in the `loopback.io` folder not at the root.
