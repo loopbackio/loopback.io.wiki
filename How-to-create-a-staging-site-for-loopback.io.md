@@ -1,4 +1,4 @@
-In addition to running the loopback.io site locally using Jekyll, you can create a "staging" site so others can see how a given set of changes will look.  Follow these steps:
+In addition to [running the loopback.io site locally](README.md) using Jekyll, you can create a "staging" site so others can see how a given set of changes will look.  Follow these steps:
 - Fork the repo into your own personal org, e.g. https://github.com/crandmck. So the new repo will be `https://github.com/<username>/loopback.io`, where `<username>` is your GitHub username, e.g. https://github.com/crandmck/loopback.io
 - Edit `_config.yml` in your fork.  In the very last line of this file, change:
     ```
