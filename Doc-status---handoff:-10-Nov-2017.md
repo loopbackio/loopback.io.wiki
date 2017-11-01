@@ -22,3 +22,4 @@ We have plans to redesign the site for GA in Q1 '18.  Here are the tracking issu
 - Brain-dump from Rand to Barbara re LoopBack, Jekyll/loopback.io, etc.
 - Touch base with Dave W about blogs in progress (see above).
 - Explain process for making a security advisory.
+- Meet with Biniam and Barbara re: apidocs, security advisories, etc.
