@@ -21,3 +21,4 @@ We have plans to redesign the site for GA in Q1 '18.  Here are the tracking issu
 - Reassign open doc issues from Rand to Barbara (all LB repos).
 - Brain-dump from Rand to Barbara re LoopBack, Jekyll/loopback.io, etc.
 - Touch base with Dave W about blogs in progress (see above).
+- Explain process for making a security advisory.
