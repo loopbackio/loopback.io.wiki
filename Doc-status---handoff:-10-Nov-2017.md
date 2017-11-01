@@ -11,10 +11,13 @@
 
 We have plans to redesign the site for GA in Q1 '18.  Here are the tracking issues: https://github.com/strongloop/loopback.io/issues?q=is%3Aissue+is%3Aopen+label%3Alb-next
 
-
-
 ## Other loose ends
 
 - Handoff info on apidocs.loopback.io (apidocs.strongloop.com); How to push to staging and prod, etc.
 - To do: Open PR for adding LB4 to loopback.io site navigation elements.
 
+## TO DO
+
+- Reassign open doc issues from Rand to Barbara (all LB repos).
+- Brain-dump from Rand to Barbara re LoopBack, Jekyll/loopback.io, etc.
+- Touch base with Dave W about blogs in progress (see above).
