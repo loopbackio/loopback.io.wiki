@@ -1,3 +1,8 @@
 - Article originally written by Tetsuo, edited by Rand into 3 blogs. 
-WIP on `lb4-dev-blog` branch: [Part1](https://github.com/strongloop/strongloop.com/blob/lb4-dev-blog/_posts/2017-11-01-intro-to-lb4-for-developers-part1.md), [Part2](https://github.com/strongloop/strongloop.com/blob/lb4-dev-blog/_posts/2017-11-01-intro-to-lb4-for-developers-part2.md), [Part3](https://github.com/strongloop/strongloop.com/blob/lb4-dev-blog/_posts/2017-11-01-intro-to-lb4-for-developers-part3.md)
-Issue: https://github.com/strongloop/loopback-next/issues/589
+  - Issue: https://github.com/strongloop/loopback-next/issues/589
+  - WIP on `lb4-dev-blog` branch in `strongloop.com` repo: [Part1](https://github.com/strongloop/strongloop.com/blob/lb4-dev-blog/_posts/2017-11-01-intro-to-lb4-for-developers-part1.md), [Part2](https://github.com/strongloop/strongloop.com/blob/lb4-dev-blog/_posts/2017-11-01-intro-to-lb4-for-developers-part2.md), [Part3](https://github.com/strongloop/strongloop.com/blob/lb4-dev-blog/_posts/2017-11-01-intro-to-lb4-for-developers-part3.md)
+- Getting started
+  - Issue: https://github.com/strongloop/loopback.io/issues/509
+  - WIP on `no-global-installs` in loopback.io repo: https://github.com/strongloop/loopback.io/tree/no-global-installs
+
+
