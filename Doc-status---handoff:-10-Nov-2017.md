@@ -23,3 +23,16 @@ We have plans to redesign the site for GA in Q1 '18.  Here are the tracking issu
 - Touch base with Dave W about blogs in progress (see above).
 - Explain process for making a security advisory.
 - Meet with Biniam and Barbara re: apidocs, security advisories, etc.
+
+From BLS:
+- Status of completeness of LB4 docs and remaining work that needs to be done
+- Go over the list of open Issues to see if any can be closed/how to resolve others
+
+## Velox 
+
+NOTE: These are not LoopBack-specific
+
+- Setting up Barbara and/or GAry as the owner of the docs.argo stack. (Velox)
+- What should be done for handing off the CLI and API docs for Velox. 
+
+
