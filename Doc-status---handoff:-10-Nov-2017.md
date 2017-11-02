@@ -28,11 +28,5 @@ From BLS:
 - Status of completeness of LB4 docs and remaining work that needs to be done
 - Go over the list of open Issues to see if any can be closed/how to resolve others
 
-## Velox 
-
-NOTE: These are not LoopBack-specific
-
-- Setting up Barbara and/or GAry as the owner of the docs.argo stack. (Velox)
-- What should be done for handing off the CLI and API docs for Velox. 
 
 
