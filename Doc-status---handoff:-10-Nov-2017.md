@@ -7,10 +7,6 @@
   - Issue: https://github.com/strongloop/loopback.io/issues/509
   - WIP on `no-global-installs` in loopback.io repo: https://github.com/strongloop/loopback.io/tree/no-global-installs
 
-## For LB4 GA
-
-We have plans to redesign the site for GA in Q1 '18.  Here are the tracking issues: https://github.com/strongloop/loopback.io/issues?q=is%3Aissue+is%3Aopen+label%3Alb-next
-
 ## Other loose ends
 
 - Handoff info on apidocs.loopback.io (apidocs.strongloop.com); How to push to staging and prod, etc.
@@ -27,6 +23,10 @@ We have plans to redesign the site for GA in Q1 '18.  Here are the tracking issu
 From BLS:
 - Status of completeness of LB4 docs and remaining work that needs to be done
 - Go over the list of open Issues to see if any can be closed/how to resolve others
+
+## For LB4 GA
+
+We have plans to redesign the site for GA in Q1 '18.  Here are the tracking issues: https://github.com/strongloop/loopback.io/issues?q=is%3Aissue+is%3Aopen+label%3Alb-next
 
 
 
