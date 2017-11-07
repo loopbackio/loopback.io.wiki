@@ -1,4 +1,4 @@
-Someone in engineering will take point on this, and the documentation is not updated until AFTER the affected module has been updated and published to npm.  This is very important, because otherwise the exploit will be publicized and users won't have any recourse to correct it.
+Someone in engineering will take point on this.  Be sure NOT to update documentation until AFTER the affected module has been updated and published to npm.  This is very important, because otherwise the exploit will be publicized and users won't have any recourse to correct it.
 
 Once npm is updated:
 
