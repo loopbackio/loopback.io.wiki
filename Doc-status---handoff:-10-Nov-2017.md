@@ -9,7 +9,7 @@
 
 ## TO DO
 
-- Handoff info on apidocs.loopback.io (apidocs.strongloop.com); How to push to staging and prod, etc.
+- Explain how to push apidocs.strongloop.com (apidocs.loopback.io) to staging and prod, etc. See [How to update LoopBack API docs](https://github.com/strongloop-internal/scrum-loopback/wiki/How-to-update-LoopBack-API-docs)
 - Reassign open doc issues from Rand to Barbara (all LB repos).
 - Brain-dump from Rand to Barbara re LoopBack, Jekyll/loopback.io, etc.
 - Touch base with Dave W about blogs in progress (see above).
