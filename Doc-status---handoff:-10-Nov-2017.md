@@ -2,9 +2,9 @@
 
 - [ ] Explain how to push apidocs.strongloop.com (apidocs.loopback.io) to staging and prod, etc. See [How to update LoopBack API docs](https://github.com/strongloop-internal/scrum-loopback/wiki/How-to-update-LoopBack-API-docs)
 - [ ] Reassign open doc issues from Rand to Barbara (all LB repos).
-- [ ] Touch base with Dave W about blogs in progress.
+- [ ] Touch base with Dave W about blogs in progress. [DONE]
 - [ ] Explain [process for making a security advisory](Process-for-making-a-security-advisory).
-- [ ] Meet with Biniam, Kevin, and Barbara re: knowledge transfer.
+- [ ] Meet with Biniam, Kevin, and Barbara re: knowledge transfer. [SCHEDULED]
 
 ## Blogs in progress for LB 4 Beta
 
