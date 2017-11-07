@@ -7,13 +7,9 @@
   - Issue: https://github.com/strongloop/loopback.io/issues/509
   - WIP on `no-global-installs` in loopback.io repo: https://github.com/strongloop/loopback.io/tree/no-global-installs
 
-## Other loose ends
-
-- Handoff info on apidocs.loopback.io (apidocs.strongloop.com); How to push to staging and prod, etc.
-- To do: Open PR for adding LB4 to loopback.io site navigation elements.
-
 ## TO DO
 
+- Handoff info on apidocs.loopback.io (apidocs.strongloop.com); How to push to staging and prod, etc.
 - Reassign open doc issues from Rand to Barbara (all LB repos).
 - Brain-dump from Rand to Barbara re LoopBack, Jekyll/loopback.io, etc.
 - Touch base with Dave W about blogs in progress (see above).
