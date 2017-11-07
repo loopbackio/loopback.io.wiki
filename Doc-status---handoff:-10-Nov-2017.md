@@ -11,14 +11,9 @@
 
 - Explain how to push apidocs.strongloop.com (apidocs.loopback.io) to staging and prod, etc. See [How to update LoopBack API docs](https://github.com/strongloop-internal/scrum-loopback/wiki/How-to-update-LoopBack-API-docs)
 - Reassign open doc issues from Rand to Barbara (all LB repos).
-- Brain-dump from Rand to Barbara re LoopBack, Jekyll/loopback.io, etc.
 - Touch base with Dave W about blogs in progress (see above).
 - Explain [process for making a security advisory](Process-for-making-a-security-advisory).
-- Meet with Biniam and Barbara re: apidocs, security advisories, etc.
-
-From BLS:
-- Status of completeness of LB4 docs and remaining work that needs to be done
-- Go over the list of open Issues to see if any can be closed/how to resolve others
+- Meet with Biniam, Kevin, and Barbara re: knowledge transfer.
 
 ## For LB4 GA
 
