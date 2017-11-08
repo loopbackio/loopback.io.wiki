@@ -4,7 +4,8 @@
 - [ ] Reassign open doc issues from Rand to Barbara (all LB repos). [DONE]
 - [ ] Touch base with Dave W about blogs in progress. [DONE]
 - [ ] Explain [process for making a security advisory](Process-for-making-a-security-advisory).
-- [ ] Meet with Biniam, Kevin, and Barbara re: knowledge transfer. [SCHEDULED]
+- [ ] Meet with Biniam, Kevin, and Barbara re: knowledge transfer. [DONE]
+- [ ] Provide additional info on how loopback.io integrates READMEs from external repos.  See [Setting up README transclusion](Setting-up-README-transclusion)
 
 ## Blogs in progress for LB 4 Beta
 
