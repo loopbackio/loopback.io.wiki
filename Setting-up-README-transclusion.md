@@ -34,5 +34,5 @@ To set this up for a new LoopBack release, do the following:
     summary: Microservice example for LoopBack 4  
     ---
     ```
-- 
+- Be sure to add the new pages (e.g. `LoopBack4-microservice-example.html`) to the sidebar navigation YAML file. 
  
