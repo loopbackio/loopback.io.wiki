@@ -1,6 +1,6 @@
 - [[Home]]
 - [[Git Notes]]
-- [Doc status handoff: 10 Nov 2017](https://github.com/strongloop/loopback.io/wiki/Doc-status---handoff:-10-Nov-2017)
+- [Doc handoff: 10 Nov 2017](https://github.com/strongloop/loopback.io/wiki/Doc-handoff:-10-Nov-2017)
 - [Open-source doc project](Proposal-to-make-LoopBack-documentation-open-source) (Archive)
   - [Migration to Jekyll](Migrating-LoopBack-Docs-to-Markdown-for-use-with-Jekyll)
   - [[Sample Confluence HTML export]]
